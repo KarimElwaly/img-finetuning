@@ -1,0 +1,40 @@
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Datasets and media test inputs
+datasets/
+test_videos/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+
+# Base pretrained weights (downloaded automatically by Ultralytics)
+yolo26*.pt
+lpr.pt
+
+# Temporary / local outputs
+*.log
+.DS_Store
+Thumbs.db
+
+# Ignore everything inside runs/ EXCEPT the 12 trained best.pt weights
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/runs/
+runs/detect/runs/*
+!runs/detect/runs/detect/
+runs/detect/runs/detect/*
+!runs/detect/runs/detect/*/
+runs/detect/runs/detect/*/*
+!runs/detect/runs/detect/*/weights/
+runs/detect/runs/detect/*/weights/*
+!runs/detect/runs/detect/*/weights/best.pt
